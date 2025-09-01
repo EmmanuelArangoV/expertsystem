@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* Quitamos el flex que causa el problema */
+    height: 100vh;
+    padding-top: 1px;
+    background: url(./components/assets/wallpaper.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.header {
+    align-self: center;
+    border-radius: 20px;
+    background: transparent;
+    border: 2px solid rgba(255,255,255,.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 32px;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.main-layout {
+    margin-left: 20px;
+    margin-right: auto;
+    width: fit-content;
+}
+
+.main-layout-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100vw;
+    min-height: 60vh;
+    gap: 20px;
+}
